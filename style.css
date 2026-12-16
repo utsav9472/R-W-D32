@@ -1,0 +1,28 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#main{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#parent{
+    height:50vh;
+    width: 50vw;
+    background-color: rgb(170, 0, 255);
+}
+
+#btn{
+  margin-left:94.6%;
+  border: 2px solid black;
+  padding: 10px;
+}
+
+#para{
+    margin:130px;
+    color: white;
+}
